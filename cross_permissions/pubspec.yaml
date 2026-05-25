@@ -1,7 +1,12 @@
 name: cross_permissions
-description: A cross-platform permissions plugin for Flutter. Check, request, and stream permission statuses across Android, iOS, macOS, Windows, Linux, and Web.
+description: A cross-platform permissions plugin for Flutter. Check, request, and stream permission statuses on Android, iOS, macOS, Windows, Linux, and Web.
 version: 0.0.1
-# publish_to: 'https://pub.dev'  # Uncomment when ready to publish
+homepage: https://github.com/jagadeeshchoudhary/cross_permissions
+repository: https://github.com/jagadeeshchoudhary/cross_permissions/tree/main/cross_permissions
+issue_tracker: https://github.com/jagadeeshchoudhary/cross_permissions/issues
+topics:
+  - permissions
+  - cross-platform
 
 environment:
   sdk: ^3.8.0
@@ -10,24 +15,12 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  cross_permissions_platform_interface:
-    path: ../cross_permissions_platform_interface
-    # version: ^0.0.1  # Use this when publishing to pub.dev
-  cross_permissions_android:
-    path: ../cross_permissions_android
-    # version: ^0.0.1
-  cross_permissions_apple:
-    path: ../cross_permissions_apple
-    # version: ^0.0.1
-  cross_permissions_windows:
-    path: ../cross_permissions_windows
-    # version: ^0.0.1
-  cross_permissions_linux:
-    path: ../cross_permissions_linux
-    # version: ^0.0.1
-  cross_permissions_web:
-    path: ../cross_permissions_web
-    # version: ^0.0.1
+  cross_permissions_platform_interface: ^0.0.1
+  cross_permissions_android: ^0.0.1
+  cross_permissions_apple: ^0.0.1
+  cross_permissions_windows: ^0.0.1
+  cross_permissions_linux: ^0.0.1
+  cross_permissions_web: ^0.0.1
 
 dev_dependencies:
   flutter_test:

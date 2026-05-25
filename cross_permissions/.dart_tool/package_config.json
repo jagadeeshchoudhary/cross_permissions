@@ -39,37 +39,37 @@
     },
     {
       "name": "cross_permissions_android",
-      "rootUri": "../../cross_permissions_android",
+      "rootUri": "file:///Users/jessie/.pub-cache/hosted/pub.dev/cross_permissions_android-0.0.1",
       "packageUri": "lib/",
       "languageVersion": "3.8"
     },
     {
       "name": "cross_permissions_apple",
-      "rootUri": "../../cross_permissions_apple",
+      "rootUri": "file:///Users/jessie/.pub-cache/hosted/pub.dev/cross_permissions_apple-0.0.1",
       "packageUri": "lib/",
       "languageVersion": "3.8"
     },
     {
       "name": "cross_permissions_linux",
-      "rootUri": "../../cross_permissions_linux",
+      "rootUri": "file:///Users/jessie/.pub-cache/hosted/pub.dev/cross_permissions_linux-0.0.1",
       "packageUri": "lib/",
       "languageVersion": "3.8"
     },
     {
       "name": "cross_permissions_platform_interface",
-      "rootUri": "../../cross_permissions_platform_interface",
+      "rootUri": "file:///Users/jessie/.pub-cache/hosted/pub.dev/cross_permissions_platform_interface-0.0.1",
       "packageUri": "lib/",
       "languageVersion": "3.8"
     },
     {
       "name": "cross_permissions_web",
-      "rootUri": "../../cross_permissions_web",
+      "rootUri": "file:///Users/jessie/.pub-cache/hosted/pub.dev/cross_permissions_web-0.0.1",
       "packageUri": "lib/",
       "languageVersion": "3.8"
     },
     {
       "name": "cross_permissions_windows",
-      "rootUri": "../../cross_permissions_windows",
+      "rootUri": "file:///Users/jessie/.pub-cache/hosted/pub.dev/cross_permissions_windows-0.0.1",
       "packageUri": "lib/",
       "languageVersion": "3.8"
     },

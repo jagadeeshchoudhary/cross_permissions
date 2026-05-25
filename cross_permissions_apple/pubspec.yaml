@@ -1,6 +1,12 @@
 name: cross_permissions_apple
-description: Apple (iOS & macOS) implementation of cross_permissions.
+description: Apple (iOS & macOS) implementation of the cross_permissions plugin.
 version: 0.0.1
+homepage: https://github.com/jagadeeshchoudhary/cross_permissions
+repository: https://github.com/jagadeeshchoudhary/cross_permissions/tree/main/cross_permissions_apple
+issue_tracker: https://github.com/jagadeeshchoudhary/cross_permissions/issues
+topics:
+  - permissions
+  - cross-platform
 
 environment:
   sdk: ^3.8.0
@@ -9,9 +15,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  cross_permissions_platform_interface:
-    path: ../cross_permissions_platform_interface
-    # version: ^0.0.1
+  cross_permissions_platform_interface: ^0.0.1
 
 dev_dependencies:
   flutter_test:

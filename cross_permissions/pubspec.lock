@@ -52,44 +52,50 @@ packages:
   cross_permissions_android:
     dependency: "direct main"
     description:
-      path: "../cross_permissions_android"
-      relative: true
-    source: path
+      name: cross_permissions_android
+      sha256: d820d8e445000627850b811fdf9fc11a9ce4f6f49d4885bfaf6d0abcc7cf5337
+      url: "https://pub.dev"
+    source: hosted
     version: "0.0.1"
   cross_permissions_apple:
     dependency: "direct main"
     description:
-      path: "../cross_permissions_apple"
-      relative: true
-    source: path
+      name: cross_permissions_apple
+      sha256: "8d11b36c8c97d48ccc6cd2851b942e3da245994c272f8cd7d6e9d35100bd8b2b"
+      url: "https://pub.dev"
+    source: hosted
     version: "0.0.1"
   cross_permissions_linux:
     dependency: "direct main"
     description:
-      path: "../cross_permissions_linux"
-      relative: true
-    source: path
+      name: cross_permissions_linux
+      sha256: "7520e40950985b500bd3b5485ac219539ba500e198d598d792989b1aa54f8871"
+      url: "https://pub.dev"
+    source: hosted
     version: "0.0.1"
   cross_permissions_platform_interface:
     dependency: "direct main"
     description:
-      path: "../cross_permissions_platform_interface"
-      relative: true
-    source: path
+      name: cross_permissions_platform_interface
+      sha256: c5acf0f43962365a84691816d7f3649132c78d6dc189221f763ddc887b8eb534
+      url: "https://pub.dev"
+    source: hosted
     version: "0.0.1"
   cross_permissions_web:
     dependency: "direct main"
     description:
-      path: "../cross_permissions_web"
-      relative: true
-    source: path
+      name: cross_permissions_web
+      sha256: "9dc5452d255ea48c6cb81e9bc251e44b8568c85c5a8bdb55e8c74af21fc926eb"
+      url: "https://pub.dev"
+    source: hosted
     version: "0.0.1"
   cross_permissions_windows:
     dependency: "direct main"
     description:
-      path: "../cross_permissions_windows"
-      relative: true
-    source: path
+      name: cross_permissions_windows
+      sha256: e77337d394c1938a08221f2361710069c4704225a820c671858af6187546c1ba
+      url: "https://pub.dev"
+    source: hosted
     version: "0.0.1"
   dbus:
     dependency: transitive

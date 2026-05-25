@@ -52,9 +52,10 @@ packages:
   cross_permissions_platform_interface:
     dependency: "direct main"
     description:
-      path: "../cross_permissions_platform_interface"
-      relative: true
-    source: path
+      name: cross_permissions_platform_interface
+      sha256: c5acf0f43962365a84691816d7f3649132c78d6dc189221f763ddc887b8eb534
+      url: "https://pub.dev"
+    source: hosted
     version: "0.0.1"
   dbus:
     dependency: "direct main"

@@ -22,7 +22,7 @@ Add `cross_permissions` to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  cross_permissions: ^0.0.1
+  cross_permissions: ^0.0.2
 ```
 
 Then run:
